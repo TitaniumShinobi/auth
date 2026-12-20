@@ -1,10 +1,16 @@
-![auth](docs/assets/auth-banner.png)
+![auth, a LIFE Technology AI Wizard](assets/auth-banner.png)
 
-auth is a transient authentication-engineering wizard. It discovers and assesses a consuming product, creates or aligns target-native authentication through an exact reviewed plan, verifies the result, emits an operator-selected secret-free receipt, and exits.
+# auth
 
-Canonical architecture: [auth transient wizard architecture](docs/AUTH_TRANSIENT_WIZARD_ARCHITECTURE.md). Public acceptance gates: [auth public-production rubric](docs/AUTH_PUBLIC_PRODUCTION_RUBRIC.md).
+**Build sign-in your product can own.**
 
-auth leaves no `.auth-runtime`, `.auth-kit`, adapter, daemon, shadow service, copied auth package, lifecycle control plane, installed auth workflow, or continuing dependency on this repository. The consuming product owns its resulting authentication source, configuration and persistence schemas, migrations, tests, standards contracts, CI, secrets, identities, sessions, and data.
+auth is LIFE Technology’s free authentication and handshakes Wizard. It assesses a product, proposes a reviewable plan, verifies the result, and exits. Your application keeps its sign-in code, secrets, sessions, and data; auth does not leave a service running behind it.
+
+## Use auth
+
+Run the source CLI from this repository with Node.js 20 or newer. Start with the read-only discovery and assessment commands below. No separate Marketplace plugin is required for this source workflow.
+
+Read the [architecture](docs/AUTH_TRANSIENT_WIZARD_ARCHITECTURE.md) and [public-production rubric](docs/AUTH_PUBLIC_PRODUCTION_RUBRIC.md) before applying a plan.
 
 ## Native workflow
 
@@ -43,3 +49,5 @@ Power-loss/fsync durability and irreversible datasource/schema migration are not
 Submit bug reports, compatibility requests, suggestions, support questions, and security concerns through the private [auth Request Intake](https://docs.google.com/forms/d/e/1FAIpQLSedgkIPwkanca6XJjb1iL2dI3rOm-4bTNF3dEXaoiT9UHXwAw/viewform). Security vulnerabilities may also be reported through GitHub's private vulnerability-reporting interface. Do not include credentials, tokens, cookies, private keys, identity databases, or user data.
 
 Security handling is defined in [SECURITY.md](SECURITY.md). Contribution and support boundaries are documented in [CONTRIBUTING.md](CONTRIBUTING.md) and [SUPPORT.md](SUPPORT.md).
+
+[LIFE Technology](https://life.thewreck.org/)
